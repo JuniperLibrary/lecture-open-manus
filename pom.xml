@@ -1,0 +1,204 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+
+  <groupId>com.uin</groupId>
+  <artifactId>lecture-open-manus</artifactId>
+  <version>1.0-SNAPSHOT</version>
+
+  <properties>
+    <!-- Java 编译器源代码版本 -->
+    <maven.compiler.source>21</maven.compiler.source>
+    <!-- Java 编译器目标版本 -->
+    <maven.compiler.target>21</maven.compiler.target>
+    <!-- 项目构建源编码 -->
+    <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+
+    <!-- Lombok 版本：用于简化 Java 代码，减少样板代码 -->
+    <lombok.version>1.18.30</lombok.version>
+    <!-- JUnit 版本：Java 单元测试框架 -->
+    <junit.version>5.11.4</junit.version>
+    <!-- Log4j2 版本：高性能日志记录框架 -->
+    <log4j2.version>2.24.3</log4j2.version>
+    <!-- Spring Boot 版本：用于快速开发 Spring 应用程序 -->
+    <springboot.version>3.3.2</springboot.version>
+    <!-- PostgreSQL JDBC 驱动版本：用于连接 PostgreSQL 数据库 -->
+    <postgresql.version>42.3.8</postgresql.version>
+    <!-- MyBatis-Plus 版本：MyBatis 的增强工具，简化数据库操作 -->
+    <mybatis-plus.version>3.5.8</mybatis-plus.version>
+    <!-- 飞书开放平台 SDK 版本：用于集成飞书 API -->
+    <oapi-sdk>2.4.8</oapi-sdk>
+    <!-- Caffeine 版本：高性能本地缓存库 -->
+    <caffeine.version>3.1.8</caffeine.version>
+    <!-- HttpClient 版本：Apache 的 HTTP 客户端库 -->
+    <httpclient.version>5.4.1</httpclient.version>
+    <!-- Spring AI 版本：Spring 生态的人工智能集成框架 -->
+    <springai.version>1.0.0-SNAPSHOT</springai.version>
+    <!-- LangChain 版本：用于构建语言模型应用的框架 -->
+    <langchain.version>1.0.0-beta1</langchain.version>
+    <!-- Maven 编译器插件版本 -->
+    <maven.compiler.plugin>3.11.0</maven.compiler.plugin>
+    <!-- Google Guava 版本：Google 提供的 Java 核心库扩展 -->
+    <guava.version>30.0-jre</guava.version>
+    <!-- Playwright 版本：用于自动化浏览器测试的库 -->
+    <playwright.version>1.50.0</playwright.version>
+    <!-- Apache Tika 版本：内容检测和解析库 -->
+    <tika.version>2.9.3</tika.version>
+    <!-- Py4J 版本：用于 Python 和 Java 之间通信的库 -->
+    <py4j.version>0.10.9.9</py4j.version>
+    <!-- GraalVM 版本：高性能 JVM 实现 -->
+    <graal.version>21.3.13</graal.version>
+  </properties>
+
+  <repositories>
+    <repository>
+      <id>Central Repository</id>
+      <url>https://repo1.maven.org/maven2/</url>
+    </repository>
+  </repositories>
+
+
+  <dependencyManagement>
+    <dependencies>
+      <dependency>
+        <groupId>dev.langchain4j</groupId>
+        <artifactId>langchain4j-community-bom</artifactId>
+        <version>${langchain.version}</version>
+        <type>pom</type>
+        <scope>import</scope>
+      </dependency>
+
+      <dependency>
+        <groupId>org.springframework.boot</groupId>
+        <artifactId>spring-boot-dependencies</artifactId>
+        <version>${springboot.version}</version>
+        <type>pom</type>
+        <scope>import</scope>
+      </dependency>
+
+
+      <dependency>
+        <groupId>org.junit</groupId>
+        <artifactId>junit-bom</artifactId>
+        <version>${junit.version}</version>
+        <type>pom</type>
+        <scope>import</scope>
+      </dependency>
+
+      <dependency>
+        <groupId>org.apache.logging.log4j</groupId>
+        <artifactId>log4j-bom</artifactId>
+        <version>${log4j2.version}</version>
+        <scope>import</scope>
+        <type>pom</type>
+      </dependency>
+    </dependencies>
+  </dependencyManagement>
+
+  <dependencies>
+
+    <dependency>
+      <groupId>org.springframework.boot</groupId>
+      <artifactId>spring-boot-starter-web</artifactId>
+    </dependency>
+
+    <dependency>
+      <groupId>org.projectlombok</groupId>
+      <artifactId>lombok</artifactId>
+      <version>${lombok.version}</version>
+    </dependency>
+
+    <dependency>
+      <groupId>org.junit.jupiter</groupId>
+      <artifactId>junit-jupiter</artifactId>
+      <scope>test</scope>
+    </dependency>
+
+    <dependency>
+      <groupId>dev.langchain4j</groupId>
+      <artifactId>langchain4j</artifactId>
+      <version>${langchain.version}</version>
+    </dependency>
+
+    <dependency>
+      <groupId>dev.langchain4j</groupId>
+      <artifactId>langchain4j-community-dashscope-spring-boot-starter</artifactId>
+    </dependency>
+
+    <dependency>
+      <groupId>com.microsoft.playwright</groupId>
+      <artifactId>playwright</artifactId>
+      <version>${playwright.version}</version>
+    </dependency>
+
+    <dependency>
+      <groupId>dev.langchain4j</groupId>
+      <artifactId>langchain4j-web-search-engine-searchapi</artifactId>
+      <version>${langchain.version}</version>
+    </dependency>
+
+    <!--    <dependency>-->
+    <!--      <groupId>dev.langchain4j</groupId>-->
+    <!--      <artifactId>langchain4j-ollama-spring-boot-starter</artifactId>-->
+    <!--      <version>${langchain.version}</version>-->
+    <!--    </dependency>-->
+
+    <!-- https://mvnrepository.com/artifact/org.apache.tika/tika-core -->
+    <dependency>
+      <groupId>org.apache.tika</groupId>
+      <artifactId>tika-core</artifactId>
+      <version>${tika.version}</version>
+    </dependency>
+
+    <!-- https://mvnrepository.com/artifact/org.apache.tika/tika-parsers-standard-package -->
+    <dependency>
+      <groupId>org.apache.tika</groupId>
+      <artifactId>tika-parsers-standard-package</artifactId>
+      <version>${tika.version}</version>
+    </dependency>
+
+    <dependency>
+      <groupId>org.apache.logging.log4j</groupId>
+      <artifactId>log4j-api</artifactId>
+    </dependency>
+
+    <dependency>
+      <groupId>org.apache.logging.log4j</groupId>
+      <artifactId>log4j-slf4j2-impl</artifactId>
+    </dependency>
+
+    <!-- Logging implementation (Log4j Core) -->
+    <dependency>
+      <groupId>org.apache.logging.log4j</groupId>
+      <artifactId>log4j-core</artifactId>
+    </dependency>
+
+    <!-- Log4j JSON-encoding support -->
+    <dependency>
+      <groupId>org.apache.logging.log4j</groupId>
+      <artifactId>log4j-layout-template-json</artifactId>
+    </dependency>
+
+    <dependency>
+      <groupId>com.google.guava</groupId>
+      <artifactId>guava</artifactId>
+      <version>${guava.version}</version>
+    </dependency>
+
+    <dependency>
+      <groupId>com.github.ben-manes.caffeine</groupId>
+      <artifactId>caffeine</artifactId>
+      <version>${caffeine.version}</version>
+    </dependency>
+
+    <!-- https://mvnrepository.com/artifact/black.ninia/jep -->
+    <dependency>
+      <groupId>black.ninia</groupId>
+      <artifactId>jep</artifactId>
+      <version>4.2.2</version>
+    </dependency>
+  </dependencies>
+
+</project>

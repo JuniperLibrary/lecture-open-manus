@@ -1,0 +1,10 @@
+Dify 是一个企业级的 Agentic AI 解决方案开发平台，它为 AI 应用提供从构思、开发到部署、监控的完整基础设施。以下是关于 Dify 的一些搜索结果摘要：
+
+1. [Dify 官网](https://dify.ai/zh) - 介绍 Dify 如何帮助企业打造能投产并创造真正价值的 Agentic AI 解决方案。
+2. [知乎文章](https://zhuanlan.zhihu.com/p/25771359587) - 介绍了 Dify 是一个开源 LLM 应用开发平台，提供从 Agent 构建到 AI workflow 编排等能力。
+3. [微信公众号文章](https://mp.weixin.qq.com/s?__biz=MjM5Mzc2NjczMQ==&mid=2651895936&idx=1&sn=1e1f96ba1ce68e95a86bc6f1006e55a3&chksm=bc5920e5b9056922a14f7f3365635acbb58e58e9ad4cece8c724ec2a5fa6a3a468074998722e&scene=27) - 提供了关于 Dify 入门与工作流节点介绍的信息。
+4. [腾讯云开发者社区文章](https://cloud.tencent.com/developer/article/2420609) - 关于如何搭建 Dify 环境（本地源码启动的方式）的文章。
+5. [CSDN博客文章](https://blog.csdn.net/m0_59163425/article/details/142368632) - 涵盖了大模型 - Dify(Agent + RAG) 的相关信息。
+6. [CSDN博客文章](https://blog.csdn.net/2503_90887322/article/details/149710163) - 介绍了 Dify 的简单信息以及如何本地安装并部署。
+7. [百度百家号文章](https://baijiahao.baidu.com/s?id=1834598310478288720&wfr=spider&for=pc) - 对比了 Dify 和实在Agent，讨论了它们的生态构建、产品矩阵和产品互补性。
+8. [掘金技术社区文章](https://article.juejin.cn/post/7478239174442369062) - 进一步解释了 Dify 作为一个大模型(LLM)应用开发平台的作用。
