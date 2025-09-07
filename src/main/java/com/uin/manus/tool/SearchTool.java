@@ -17,7 +17,7 @@ public class SearchTool implements Tool {
 
   private WebSearchTool webSearchTool = new WebSearchTool(
       SearchApiWebSearchEngine.builder()
-          .apiKey("CB5NnKthPMbP44wWzshxbgQw")
+          .apiKey("")
           .engine("baidu")
           .build()
   );

@@ -2,5 +2,5 @@ langchain4j:
   community:
     dashscope:
       chat-model:
-        api-key: sk-4d55e3cc4c184b61aba53cc51a178d46
+        api-key:
         model-name: qwen-max
